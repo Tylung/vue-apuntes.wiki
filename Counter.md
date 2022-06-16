@@ -80,7 +80,7 @@ Las propiedades computades sirven para almacenar una función en cache y no se t
 ### Ejemplos
 
 ```js
-<Counter title="Hola Mundo"> 
+<Counter title="Hola Mundo" /> 
 ```
 
 Tendra por titulo Hola Mundo

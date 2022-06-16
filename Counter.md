@@ -104,3 +104,24 @@ Para asignarle un numero para empezar correctamente es usar el `v-bind`
 // or 
 <Counter :start="10"/> ✔️
 ```
+
+Y por la parte de Css esta el css de principiante de Fernando Herrera 🤣, aunque bueno no es como que yo tenga un alto nivel de css 
+
+```css
+button {
+    background-color: #64bb87;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    color: #fff;
+    cursor: pointer;
+    margin: 0 5px;
+    padding: 5px 15px;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    background-color: #1abc9c;
+    transition: 0.3s ease-in-out;
+}
+```
+

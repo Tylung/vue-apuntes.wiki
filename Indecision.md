@@ -2,8 +2,6 @@ Este es el componente de mi aplicación Indecision, tiene las funcionalidades pr
 
 ## Template 
 
----
-
 Primeramente verifica con el v-if si existe la propiedad reactiva img y si existe la reenderiza y le da un fondo negro
 
 ```html

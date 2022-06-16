@@ -21,6 +21,66 @@ props: {
             }
         }
     },
-}
 ```
-    
+
+> Tambien cuenta con una funcion validator que sirve para que el valor que se coloque a la prop start sea mayor a 0 
+
+## Metodos
+
+---
+
+Este componente cuenta con 3 metodos 
+
+```js
+ methods: {
+        getSquare() {
+            console.log('getSquareValue')
+            return this.counter * this.counter
+        },
+        // increase
+        increase() {
+            // this.counter =  this.counter + 1
+            this.counter++
+        },
+        // decrease
+        decrease() {
+            // this.counter =  this.counter - 1
+            this.counter--
+        }
+    },
+```
+
+`getSquare` -> Sirve para obtener el `counter` al cuadrado
+
+`increase` -> Sirve para incrementar el valor de `counter` en 1
+
+`decrease` -> Sirve para decrementar el valor de `counter` en 1  
+
+## Propiedades computadas
+
+```js
+computed: {
+        squareCounter() {
+            console.log('computed squareCounter')
+            return this.counter * this.counter
+        },
+        customTitle() {
+            return this.title ? this.title : 'Counter'
+            // return this.title || 'Counter'
+        }
+    }
+```
+
+Las propiedades computades sirven para almacenar una función en cache y no se tenga que estar ejecutando cada vez que se llama y estan diseñadas para hacer tareas simples
+
+`customTitle` -> Verifica la propiedad title y si no tiene valor pone por defecto 'Counter'
+
+`squareCounter` -> Calcula el valor de `counter` al cuadrado pero si y alo ha calculado antes no lo vuelve a ejecutar
+
+### Ejemplos
+
+```js
+<Counter title="Hola Mundo"> 
+```
+
+Tendra por titulo Hola Mundo

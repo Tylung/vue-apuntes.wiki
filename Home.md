@@ -2,4 +2,4 @@
 
 ## Getting Started
 
-[Counter Component](https://github.com/Tylung/vue-apuntes/wiki/Home/Counter)
+[Counter Component](https://github.com/Tylung/vue-apuntes/wiki/Counter)

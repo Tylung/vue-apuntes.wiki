@@ -92,7 +92,15 @@ Tendra por titulo Hola Mundo
 Tendra por titulo Counter
 
 ```js
-<Counter start="10"> ❌
+<Counter start="10"/> ❌
 ```
 
 Dara error porque espera un `Number`
+
+Para asignarle un numero para empezar correctamente es usar el `v-bind`
+
+```js
+<Counter v-bind:start="10"/> ✔️
+// or 
+<Counter :start="10"/> ✔️
+```

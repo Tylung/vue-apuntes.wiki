@@ -2,3 +2,4 @@
 
 ## Getting Started
 
+[link](https://github.com/Tylung/vue-apuntes/wiki/Home)

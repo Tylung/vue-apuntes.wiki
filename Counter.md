@@ -84,3 +84,15 @@ Las propiedades computades sirven para almacenar una función en cache y no se t
 ```
 
 Tendra por titulo Hola Mundo
+
+```js
+<Counter /> 
+```
+
+Tendra por titulo Counter
+
+```js
+<Counter start="10"> ❌
+```
+
+Dara error porque espera un `Number`

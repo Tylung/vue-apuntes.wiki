@@ -104,6 +104,7 @@ Para asignarle un numero para empezar correctamente es usar el `v-bind`
 // or 
 <Counter :start="10"/> ✔️
 ```
+## Css
 
 Y por la parte de Css esta el css de principiante de Fernando Herrera 🤣, aunque bueno no es como que yo tenga un alto nivel de css 
 

@@ -1,5 +1,3 @@
-# Counter.vue
-
 Este componente tiene la funcionalidad de servir como contador, tiene 2 botones, uno para incrementar el numero y otro para decrementarlo
 
 ```vue

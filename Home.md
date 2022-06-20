@@ -5,3 +5,5 @@
 [Counter Component](https://github.com/Tylung/vue-apuntes/wiki/Counter)
 
 [Indecision Component](https://github.com/Tylung/vue-apuntes/wiki/Indecision)
+
+[Import a Component](https://github.com/Tylung/vue-apuntes/wiki/Importar-un-componente)

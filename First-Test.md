@@ -30,4 +30,4 @@ En esta prueba se verifica si `value` es mayor a 10
 
 Si falla la prueba y value es menor o igual a 10 dara error :fire:
 
-Pero si value es mayor a 10 pasara el test :heavy_check_mark: 
+Pero si value es mayor a 10 pasara el test ✔️ 

@@ -3,7 +3,7 @@
 Dentro del div, se crea una lista desordenada y los `li` tienen la directiva `v-for` para crear el nombre de un pokemon en cada li, esto se guia por el id de la prop pokemon, por ello solo crea 4 li, es el numero de pokemones. Ademas espera un click y lanza un `$emit`, que emite el evento selection-pokemon del PokemonPage.vue y le manda como parametro el `pokemon.id` del li del pokemon que seleccionaste,  haciendo esto podemos saber exactamente que pokemon selecciono el usuario.
 
 
-```html
+```vue
 <div class="options-container">
         <ul>
         <li 

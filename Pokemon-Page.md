@@ -40,6 +40,8 @@ Div de la respuesta
 </div>
 ```
 
+Este div solo se mostrara si la prop `showAnswer` es igual a `true`, tiene la clase `fase-in`, que le da una animación de entrada y el boton esta esperando un click para ejecutar el metodo `newGame()` 
+
 ## Script 
 
 Primero importamos los componentes que necesitamos
@@ -136,7 +138,7 @@ Al final del export default llama al metodo mounted, lo que hace es ejecutar un 
 
 ## Style
 
-Por parte del css, solo se colocan estilos simples para el boton y para que los elementos de la App esten centrados, se coloca el atributo *scope*, para indicar que solo se aplicaran los estilos a este componente
+Por parte del css, solo son estilos simples para el boton y para que los elementos de la App esten centrados, se coloca el atributo *scope*, para indicar que solo se aplicaran los estilos a este componente
 
 ```html
 <style scope>

@@ -9,8 +9,8 @@ En el template tenemos la estructura de la aplicación, donde usamos los compone
 Espere porfavor .... 
 </h1>
 
-    <div v-else class="game"> 
-        code...      
+<div v-else class="game"> 
+   code...      
 </div>
 ```
 
@@ -18,7 +18,7 @@ Primeramente tenemos unas directivas de `v-if` y `v-else` para mostrar o no la a
 
 ### Los componentes :file_folder:
 
-```html
+```vue
  <PokemonPicture
         :pokemon-id="pokemon.id"
         :show-pokemon="showPokemon" />    

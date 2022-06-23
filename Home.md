@@ -10,4 +10,11 @@
 
 [First test](https://github.com/Tylung/vue-apuntes/wiki/First-test)
 
+## Pokemon App
+
+[Pokemon Page Component](https://https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Page)
+
+
+
+
 

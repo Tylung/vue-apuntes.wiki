@@ -2,7 +2,7 @@
 
 En el template tenemos la estructura de la aplicación, donde usamos los componentes `PokemonPicture` y `Pokemon Options` 
 
-### Renderizado de la App  :zap: 
+### Renderizado de la App :zap: 
 
 ```html
 <h1 v-if="!pokemon" class="wait">
@@ -16,7 +16,7 @@ Espere porfavor ....
 
 Primeramente tenemos unas directivas de `v-if` y `v-else` para mostrar o no la applicación, esto porque al hacer la petición http a la pokeapi tarda, por ello mostramos un mensaje de loading.., si no existe la property pokemon aún no lo mostrará
 
-### Los componentes  :file_folder:
+### Los componentes :file_folder:
 
 ```html
  <PokemonPicture
@@ -29,7 +29,7 @@ Primeramente tenemos unas directivas de `v-if` y `v-else` para mostrar o no la a
 
 Los componentes reciben los atributos necesarios para trabajar, el `PokemonPicture` recibe el id del pokemon y la opcion si se muestra o no la imagen del pokemon. El `PokemonOptions` recibe el arreglo de pokemones y un evento custom que verifica la respuesta del usuario
 
-### Div de la respuesta
+Div de la respuesta
 
 ```html
 <div v-if="showAnswer">
@@ -42,7 +42,7 @@ Los componentes reciben los atributos necesarios para trabajar, el `PokemonPictu
 
 ## Script 
 
-### Primero importamos los componentes que necesitamos
+Primero importamos los componentes que necesitamos
 
 ```js
 import PokemonPicture  from '@/components/PokemonPicture'
@@ -50,7 +50,7 @@ import PokemonOptions from '@/components/PokemonOptions'
 import getPokemonOptions from '@/helpers/getPokemonOptions'
 ```
 
-### Despues en el export default traemos los componentes y declaramos varias propiedades reactivas en la data
+Despues en el export default traemos los componentes y declaramos varias propiedades reactivas en la data
 
 ```js
 export default {
@@ -76,7 +76,7 @@ Las propiedades son:
 4. **showAnswer** - Es la respuesta que le daremos al usuario si adivina o no el pokemon, por defecto es `false`
 5. **message** - Es el mensaje para el usuario para decirle si gano o perdió
 
-### En el mismo export default definimos varios metodos para que nuestra App funcioné
+En el mismo export default definimos varios metodos para que nuestra App funcioné
 
 ```js
  methods: {

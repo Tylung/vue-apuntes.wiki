@@ -12,7 +12,7 @@
 
 ## Pokemon App
 
-[Pokemon Page Component](https://https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Page)
+[Pokemon Page Component](https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Page)
 
 
 

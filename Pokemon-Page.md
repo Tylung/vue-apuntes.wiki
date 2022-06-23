@@ -1,10 +1,8 @@
 ## Template
 
----
-
 En el template tenemos la estructura de la aplicación, donde usamos los componentes `PokemonPicture` y `Pokemon Options` 
 
-### Renderizado de la App :zap: 
+### Renderizado de la App  :zap: 
 
 ```html
 <h1 v-if="!pokemon" class="wait">
@@ -18,7 +16,7 @@ Espere porfavor ....
 
 Primeramente tenemos unas directivas de `v-if` y `v-else` para mostrar o no la applicación, esto porque al hacer la petición http a la pokeapi tarda, por ello mostramos un mensaje de loading.., si no existe la property pokemon aún no lo mostrará
 
-### Los componentes :file_folder:
+### Los componentes  :file_folder:
 
 ```html
  <PokemonPicture
@@ -43,8 +41,6 @@ Los componentes reciben los atributos necesarios para trabajar, el `PokemonPictu
 ```
 
 ## Script 
-
----
 
 ### Primero importamos los componentes que necesitamos
 

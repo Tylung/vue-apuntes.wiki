@@ -75,3 +75,20 @@ Al final del archivo se exporta de manera default la funcion `getPokemonOptions`
 ```js
 export default getPokemonOptions
 ```
+
+Y se manda a llamar en el `PokemonPage.vue` 
+
+```js
+import getPokemonOptions from '@/helpers/getPokemonOptions'
+```
+
+Y se utiliza en el método `mixPokemonArray()`
+
+```js
+  async mixPokemonArray() {
+            this.pokemonArr = await getPokemonOptions()
+
+            const rndInt = Math.floor( Math.random() * 4 )
+            this.pokemon = this.pokemonArr[rndInt]
+    },
+```

@@ -16,6 +16,6 @@
 
 [Pokemon Picture Component](https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Picture)
 
-
+[Pokemon Options Component](https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Options)
 
 

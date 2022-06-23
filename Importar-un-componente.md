@@ -2,7 +2,7 @@
 
 ### 1. Colocar el componente en el Template del `App.vue`
 
-```html
+```vue
 <template>
 
   <Indecision />

@@ -14,6 +14,7 @@
 
 [Pokemon Page Component](https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Page)
 
+[Pokemon Picture Component](https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Picture)
 
 
 

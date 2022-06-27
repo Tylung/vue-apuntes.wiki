@@ -1,6 +1,14 @@
 # Welcome to the vue-apuntes wiki!
 
-## Getting Started
+### App Pokemon game
+
+Production App
+
+https://whoisthatpokemon-game.netlify.app/
+
+Enjoy the pokemon game 😀
+
+## Intro Vue
 
 [Counter Component](https://github.com/Tylung/vue-apuntes/wiki/Counter)
 

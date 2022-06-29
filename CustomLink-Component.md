@@ -4,7 +4,7 @@ Este componente es como un router-view hecho a mano con un componente de Vue
 
 Antes de hablar del CustomLink debemos de hablar de su padre el NavBar que le da los parámetros para que pueda funcionar.
 
-La razón de porque el link es un objeto es porque al momento de crear el NavBar que estamos haciendo, vamos a recibir un arreglo de links que recorreremos con un v-for, ademas de que se necesitan trabajar con los atributos de cada link
+La razón de porque el link es un objeto es porque al momento de crear el CustomLink que estamos haciendo, vamos a recibir un arreglo de links que recorreremos con un v-for, ademas de que se necesitan trabajar con los atributos de cada link
 
 Archivo: src/modules/shared/components/NavBar.vue
 

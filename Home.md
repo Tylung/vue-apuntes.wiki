@@ -34,6 +34,7 @@ Enjoy the pokemon game 😀
 
 [Vue Router Configuration](https://github.com/Tylung/vue-apuntes/wiki/Vue-Router-Config)
 
+[Lazy Load & 404 Page](https://github.com/Tylung/vue-apuntes/wiki/Lazy-Load-&-404-Page)
 
 ## Vuex 
 

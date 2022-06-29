@@ -24,6 +24,7 @@ import { createRouter, createWebHashHistory } from 'vue-router';
 import AboutPage from '@/modules/pokemon/pages/AboutPage';
 import ListPage from '@/modules/pokemon/pages/ListPage';
 import PokemonPage from '@/modules/pokemon/pages/PokemonPage';
+// Son las paginas que vamos a usar para las rutas
 
 const routes = [
     { path: '/', component: ListPage },

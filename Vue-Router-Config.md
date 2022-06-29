@@ -48,7 +48,7 @@ La constante router cera la instancia de router que recibe el arreglo de las rut
 import { createRouter, createWebHashHistory } from 'vue-router';
 ```
 
-Y para que todo esto funcione se tiene que usar en la app
+Y para que todo esto funcione se tiene que usar en la app e usar el `routerview` en el App.vue
 
 Archivo: src/main.js
 
@@ -64,4 +64,16 @@ createApp(App)
     .mount('#app')
 ```
 
+```vue
+<template>
+  <img alt="Vue logo" src="./assets/logo.png">
+  <router-view />
+</template>
 
+<script>
+export default {
+  name: 'App',
+  components: {}
+}
+</script>
+```

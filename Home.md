@@ -44,6 +44,8 @@ Enjoy the pokemon game 😀
 
 [CustomLink Component](https://github.com/Tylung/vue-apuntes/wiki/CustomLink-Component)
 
+[PokemonLayout & Children Routes](https://github.com/Tylung/vue-apuntes/wiki/PokemonLayout)
+
 ## Vuex 
 
 

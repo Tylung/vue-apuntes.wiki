@@ -1,6 +1,6 @@
 Los layouts son componentes totalmente corrientes de vue pero que cuentan con el router-view, por lo cual apareceran en cada una de las rutas de mi app, al menos que manejemos las **rutas hijas**, que son las rutas que cuelgan de una ruta principal, en este caso de pokemon.
 
-Por ejemplo para ir al home de pokemon habra que poner la ruta /pokemon/home.
+> Por ejemplo para ir al home de pokemon habra que poner la ruta /pokemon/home.
 
 Archivo: src/modules/pokemon/layouts/PokemonLayout.vue
 

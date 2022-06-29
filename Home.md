@@ -50,4 +50,5 @@ Enjoy the pokemon game 😀
 
 ## Vuex 
 
+[What is Vuex?](https://github.com/Tylung/vue-apuntes/wiki/What-is-Vuex%3F)
 

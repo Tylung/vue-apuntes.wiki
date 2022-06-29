@@ -2,17 +2,17 @@ Cada instancia de componente de Vue pasa por una serie de pasos de inicializaci�
 
 
 1. beforeCreate()
-    * Algo
+    * Se llama cuando se inicializa la instancia. Antes de procesar otras opciones como data() o computed.
 2. created()
-    * Algo
+    * Se llama después de que la instancia haya terminado de procesar todas las opciones relacionadas con el estado. Cuando se llama a este enlace, se ha configurado lo siguiente: datos reactivos, properties, methods, y los watchers
 3. beforeMount()
-    * Algo
+    * Se llama justo antes de montar el componente. Aun no se renderiza la app
 4. mounted()
-    * Algo
+    * Se llama después de que se haya montado el componente.
 5. beforeUpdate()
-    * Algo
+    * Llamado justo antes de que el componente esté a punto de actualizar su árbol DOM debido a un cambio de estado reactivo.
 6. updated()
-    * Algo
+    * Llamado después de que el componente haya actualizado su árbol DOM debido a un cambio de estado reactivo.
 7. activated()
     * Algo
 8. deactivated()

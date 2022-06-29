@@ -6,4 +6,6 @@ En una app web tradicional, le hace una solicitud inicial al backend para que tr
 
 ## SPA 
 
-De igual manera le hace una solicitud inicial y el servidor le responde con una pagina web, pero las spa usualmente vienen bien cargadas de archivos de Js, lo cual puede hacer más lenta la descarga, pero ese código de Js es lo suficientemente autónomo para que pueda reaccionar a lo que el cliente necesite, esto con la minima interacción con el backend posible
+De igual manera le hace una solicitud inicial y el servidor le responde con una pagina web, pero las spa usualmente vienen bien cargadas de archivos de Js, lo cual puede hacer más lenta la descarga, pero ese código de Js es lo suficientemente autónomo para que pueda reaccionar a lo que el cliente necesite, esto con la mínima interacción con el backend posible. Pero llega un punto en donde si o si se le tendrá que interactuar con el servidor. 
+
+* El spa solo va a hacer peticiones al backend cuando sea absolutamente necesario 

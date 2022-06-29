@@ -44,7 +44,24 @@ La raiz `/` de la aplicación es la pagina inicial, si se dirige al `/about` ira
 
 La constante router cera la instancia de router que recibe el arreglo de las rutas y el tipo de historial, que estos son importados del paquete de router
 
-```
+```js
 import { createRouter, createWebHashHistory } from 'vue-router';
 ```
+
+Y para que todo esto funcione se tiene que usar en la app
+
+Archivo: src/main.js
+
+```js
+import { createApp } from 'vue'
+import App from './App.vue'
+
+createApp(App).mount('#app')
+import router from './router/router';
+
+createApp(App)
+    .use( router )
+    .mount('#app')
+```
+
 

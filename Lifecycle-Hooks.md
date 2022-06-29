@@ -18,12 +18,12 @@ Cada instancia de componente de Vue pasa por una serie de pasos de inicializaci�
 8. deactivated()
     * Llamado después de que la instancia del componente se elimine del DOM como parte de un árbol almacenado en caché por [KeepAlive](https://vuejs.org/api/built-in-components.html#keepalive)
 9. beforeUnmount()
-    * Algo
+    * Llamado justo antes de que se desmonte una instancia de componente.
 10. unmounted()
-    * Algo
+    * Llamado después de que el componente ha sido desmontado.
 11. errorCaptured()
-    * Algo
+    * Se llama cuando se captura un error que se propaga desde un componente descendiente.
 12. renderTracked()
-    * Algo
+    * Se llama cuando el efecto de representación del componente ha rastreado una dependencia reactiva.
 13. renderTriggered()
-    * Algo
+    * Se llama cuando una dependencia reactiva activa el efecto de representación del componente para que se vuelva a ejecutar.

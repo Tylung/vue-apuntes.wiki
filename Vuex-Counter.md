@@ -67,7 +67,7 @@ export default {
 1. Directamente en el template `<h2> Direct access: {{ $store.state.count }} </h2>`
 2. En una propiedad computada:
 
-```vue 
+```js
 countComputed() {
             return this.$store.state.count
  }
@@ -75,7 +75,7 @@ countComputed() {
 
 3. Con el mapState: 
 
-```vue
+```js
  ...mapState(['count'])
 ```
 
@@ -92,9 +92,8 @@ import { defineAsyncComponent } from 'vue';
 export default {
   name: 'App',
   components: {
+      Counter: defineAsyncComponent(() => import('./components/counter-vuex.vue'))
   }
-    Counter: defineAsyncComponent(() => import('./components/counter-vuex.vue'))
-}
 }
 </script>
 ```

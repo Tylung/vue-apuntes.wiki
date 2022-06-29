@@ -36,3 +36,4 @@ Archivo: src/modules/shared/components/NavBar.vue
 </template>
 ```
 
+El atributo `to` le indica hacia donde va a ir el link, es como el href del <a>

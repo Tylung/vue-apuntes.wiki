@@ -46,6 +46,8 @@ Enjoy the pokemon game 😀
 
 [PokemonLayout & Children Routes](https://github.com/Tylung/vue-apuntes/wiki/PokemonLayout)
 
+[Guards](https://github.com/Tylung/vue-apuntes/wiki/Guards)
+
 ## Vuex 
 
 

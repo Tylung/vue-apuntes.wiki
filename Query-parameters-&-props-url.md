@@ -63,7 +63,7 @@ Hay una mejor forma de recibir las propiedades de una url
       path: '/:id', 
       name: 'pokemon-id',
       component: () => import(/* webpackChunkName: "PokemonPage"*/ '@/modules/pokemon/pages/PokemonPage')  
-      props: ( route ) => { ✔️ 
+      props: ( route ) => { 
         const id = Number(route.params.id)
         return isNaN( Number(id) ) ? { id: 1 } : { id }
      }

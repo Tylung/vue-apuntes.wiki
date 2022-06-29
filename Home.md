@@ -42,6 +42,8 @@ Enjoy the pokemon game 😀
 
 [Redirections](https://github.com/Tylung/vue-apuntes/wiki/Redirections)
 
+[CustomLink Component](https://github.com/Tylung/vue-apuntes/wiki/CustomLink-Component)
+
 ## Vuex 
 
 

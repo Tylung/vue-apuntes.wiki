@@ -10,4 +10,6 @@
 
 [PokemonLayout & Children Routes](https://github.com/Tylung/vue-apuntes/wiki/PokemonLayout)
 
+[DBZ Layout](https://github.com/Tylung/vue-apuntes/wiki/DBZ-Layout)
+
 [Guards](https://github.com/Tylung/vue-apuntes/wiki/Guards)

@@ -32,7 +32,7 @@ Enjoy the pokemon game 😀
 
 [SPA Single Page Application](https://github.com/Tylung/vue-apuntes/wiki/Single-Page-App)
 
-
+[Vue Router](https://github.com/Tylung/vue-apuntes/wiki/Vue-Router-Config)
 
 
 ## Vuex 

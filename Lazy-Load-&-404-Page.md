@@ -26,6 +26,8 @@ const routes = [
 
 Cuando se llame a cualquier componente, este se importara, mientras no se cargará ese archivo.
 
+> Siempre se debe importar con una función de flecha sino dará error!
+
 ```js
 const routes = [
     ...

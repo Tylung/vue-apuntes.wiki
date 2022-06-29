@@ -40,5 +40,11 @@ const router = createRouter({
 export default router 
 ```
 
+La raiz `/` de la aplicación es la pagina inicial, si se dirige al `/about` ira a la pagina AboutPage
 
+La constante router cera la instancia de router que recibe el arreglo de las rutas y el tipo de historial, que estos son importados del paquete de router
+
+```
+import { createRouter, createWebHashHistory } from 'vue-router';
+```
 

@@ -27,3 +27,9 @@ Enjoy the pokemon game 😀
 [Pokemon Options Component](https://github.com/Tylung/vue-apuntes/wiki/Pokemon-Options)
 
 [PokeApi Integration](https://github.com/Tylung/vue-apuntes/wiki/PokeApi-Integration)
+
+## Vue - Router
+
+[SPA Single Page Application](https://github.com/Tylung/vue-apuntes/wiki/Single-Page-App)
+
+

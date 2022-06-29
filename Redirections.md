@@ -3,15 +3,16 @@ Las redirecciones nos sirven para enviar al usuario a una diferente a la que qui
 Archivo: src/modules/pokemon/pages/PokemonPage.vue
 
 ```js
-   async getPokemon() {
-            try {
-                const pokemon = await fetch(`https://pokeapi.co/api/v2/pokemon/${ this.id }`).then( r => r.json() )
-                console.log(pokemon)
-                this.pokemon = pokemon
-            } catch(error) {
-                this.$router.push('/')
-                console.log('No hay nada que hacer aquí')
-            }
+async getPokemon() {
+    try {
+       const pokemon = await fetch(`https://pokeapi.co/api/v2/pokemon/${ this.id }`).then( r => r.json() )
+       console.log(pokemon)
+       this.pokemon = pokemon
+    } catch(error) {
+       this.$router.push('/')
+       console.log('No hay nada que hacer aquí')
+    }
+}
 ```
 
 En este código  tratará de hacer la petición http pero si algo sale mal, el router con el metodo push enviará al usuario a la raiz del proyecto

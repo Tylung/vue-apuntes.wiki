@@ -91,6 +91,7 @@ Para ejecutar un guard en una ruta especifica, usamos la propiedad `beforeEnter`
 Archivo: src/router/router.js
 
 ```js
+...
 {
 	path: '/dbz',
 	name: 'dbz',
@@ -102,6 +103,7 @@ Archivo: src/router/router.js
 			name: 'dbz-characters',
 			component: () => import(/* webpackChunkName: "Dbz-characters"*/ '@/modules/dbz/pages/Characters'),
 		},
+               ...
     ]
 }
 ```

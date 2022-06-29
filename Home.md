@@ -40,6 +40,8 @@ Enjoy the pokemon game 😀
 
 [Query parameters and props url](https://github.com/Tylung/vue-apuntes/wiki/Query-parameters-%26-props-url/)
 
+[Redirections](https://github.com/Tylung/vue-apuntes/wiki/Redirections)
+
 ## Vuex 
 
 

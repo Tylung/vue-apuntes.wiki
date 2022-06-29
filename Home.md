@@ -38,6 +38,8 @@ Enjoy the pokemon game 😀
 
 [Lifecycle Hooks](https://github.com/Tylung/vue-apuntes/wiki/Lifecycle-Hooks)
 
+[Query parameters and props url](https://github.com/Tylung/vue-apuntes/wiki/Query-parameters-%26-props-url/)
+
 ## Vuex 
 
 

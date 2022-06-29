@@ -20,5 +20,19 @@ export default {
 </script>
 ```
 
+Los `<router-links>` son muy similares a los `<a>` de html
 
+Archivo: src/modules/shared/components/NavBar.vue
+
+```vue
+<template>
+
+    <div>
+        <router-link to="/">PokemonList</router-link>
+        <router-link to="/id">Pokemon by Id</router-link>
+        <router-link to="/about">About</router-link>
+    </div>
+
+</template>
+```
 

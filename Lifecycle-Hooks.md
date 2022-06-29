@@ -14,9 +14,9 @@ Cada instancia de componente de Vue pasa por una serie de pasos de inicializaci�
 6. updated()
     * Llamado después de que el componente haya actualizado su árbol DOM debido a un cambio de estado reactivo.
 7. activated()
-    * Algo
+    * Se llama después de que la instancia del componente se inserta en el DOM como parte de un árbol almacenado en caché por [<KeepAlive>](https://vuejs.org/api/built-in-components.html#keepalive)
 8. deactivated()
-    * Algo
+    * Llamado después de que la instancia del componente se elimine del DOM como parte de un árbol almacenado en caché por [<KeepAlive>](https://vuejs.org/api/built-in-components.html#keepalive)
 9. beforeUnmount()
     * Algo
 10. unmounted()

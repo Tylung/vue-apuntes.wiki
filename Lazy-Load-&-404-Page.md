@@ -10,7 +10,7 @@ const routes = [
     // { path: '/:pathMatch(.*)*', component: NoPageFound }, ❌
     { 
       path: '/', 
-      component: import(/* webpackChunkName: "ListPage"*/ '@/modules/pokemon/pages/ListPage') ✔️
+      component: () => import(/* webpackChunkName: "ListPage"*/ '@/modules/pokemon/pages/ListPage') ✔️
     },
     { 
       path: '/about', 
@@ -18,7 +18,7 @@ const routes = [
     },
     { 
       path: '/id', 
-      component: import(/* webpackChunkName: "PokemonPage"*/ '@/modules/pokemon/pages/PokemonPage')  
+      component: () => import(/* webpackChunkName: "PokemonPage"*/ '@/modules/pokemon/pages/PokemonPage')  
     },
    ...
   ]
@@ -31,7 +31,7 @@ const routes = [
     ...
     { 
       path: '/:pathMatch(.*)*', 
-      component: import(/* webpackChunkName: "NoFoundPage"*/ '@/modules/shared/pages/NoPageFound') 
+      component: () => import(/* webpackChunkName: "NoFoundPage"*/ '@/modules/shared/pages/NoPageFound') 
     },
   ]
 ```

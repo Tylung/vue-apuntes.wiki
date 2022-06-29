@@ -30,4 +30,4 @@ createApp(App)
 ```
 
 Se define el componente del contador
-[Counter Structure]()
+[Counter Structure](https://github.com/Tylung/vue-apuntes/wiki/Counter-Structure)

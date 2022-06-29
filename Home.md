@@ -52,3 +52,4 @@ Enjoy the pokemon game 😀
 
 [What is Vuex?](https://github.com/Tylung/vue-apuntes/wiki/What-is-Vuex%3F)
 
+[Vuex Counter](https://github.com/Tylung/vue-apuntes/wiki/Vuex-Counter)

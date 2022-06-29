@@ -29,5 +29,4 @@ createApp(App)
     .mount('#app')
 ```
 
-Se define el componente del contador
-[Counter Structure](https://github.com/Tylung/vue-apuntes/wiki/Counter-Structure)
+[Counter Structure](https://github.com/Tylung/vue-apuntes/wiki/Vuex-Counter-Structure)

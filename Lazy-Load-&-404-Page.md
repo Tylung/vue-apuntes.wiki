@@ -28,6 +28,8 @@ Cuando se llame a cualquier componente, este se importara, mientras no se cargar
 
 > Siempre se debe importar con una función de flecha sino dará error! :fire:
 
+* El webpackChunkName es el nombre que tendra el archivo cuando se importe, sirve para identificar que archivos carga la aplicación
+
 ```js
 const routes = [
     ...

@@ -47,6 +47,9 @@ countComputed() {
  ...mapState(['count'])
 ```
 
+El mapState es una funcion que regresa como se encuentra el estado de vuex, por lo que le pasamos como parametro lo que queremos sacar del state. En este caso el count
+
+
 y se hace la importacion en el App.vue
 
 ```vue

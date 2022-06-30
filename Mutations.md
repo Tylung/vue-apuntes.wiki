@@ -36,7 +36,6 @@ Archivo: src/components/counter-vuex.vue
    ...
     <button @click="increment">increment +1</button>
     <button @click="incrementBy">increment +5</button>
-    <button @click="randomInt">Random</button>
 
     <h1>mapState</h1>
     <h2>mapState: {{ count }} </h2>

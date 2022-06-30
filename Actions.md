@@ -3,9 +3,28 @@ Las actions son como metodos que pueden ser asíncronos, disparan un commit de u
 * Dispatch action
 * Commit mutation
 
+Archivo: src/helpers/getRandomInt
+
+La  funcion getRandomInt es asíncrona, tarda 1 seg en realizar su trabajo y devuelve un numero random del 1 al 20
+
+```js
+const getRandomInt = () => {
+    return new Promise ( resolve => {
+
+        const rndInt = Math.floor((Math.random() * 20) + 1)
+
+        setTimeout(() => {
+            resolve( rndInt )
+        }, 1000)
+    })
+}
+
+export default getRandomInt
+```
+
+La importamos en el archivo index.js
+
 Archivo: src/store/index.js
-
-
 
 ```js
 import getRandomInt from '../helpers/getRandomInt'
@@ -42,3 +61,4 @@ export default createStore({
 })
 ```
 
+En actions llamamos a la funcion incrementRandomInt y le pasamos el context que tiene informacion sobre el contexto del store o donde nos encontremos, por eso hacemos `context.commit('incrementBy', randomInt)`, que llama a la mutation `incrementBy` pasandole como parámetro el numero random

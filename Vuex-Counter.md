@@ -30,3 +30,5 @@ createApp(App)
 ```
 
 [Leer el State - mapState](https://github.com/Tylung/vue-apuntes/wiki/Leer-el-State)
+
+[Mutations](https://github.com/Tylung/vue-apuntes/wiki/Mutations)

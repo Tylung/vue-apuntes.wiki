@@ -29,4 +29,4 @@ createApp(App)
     .mount('#app')
 ```
 
-[Counter Structure](https://github.com/Tylung/vue-apuntes/wiki/Vuex-Counter-Structure)
+[Leer el State - mapState](https://github.com/Tylung/vue-apuntes/wiki/Leer-el-State)

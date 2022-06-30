@@ -36,3 +36,7 @@ createApp(App)
 ### Mutations
 
 [Mutations](https://github.com/Tylung/vue-apuntes/wiki/Mutations)
+
+### Actions
+
+[Actions](https://github.com/Tylung/vue-apuntes/wiki/Actions)

@@ -62,3 +62,37 @@ export default createStore({
 ```
 
 En actions llamamos a la funcion incrementRandomInt y le pasamos el context que tiene informacion sobre el contexto del store o donde nos encontremos, por eso hacemos `context.commit('incrementBy', randomInt)`, que llama a la mutation `incrementBy` pasandole como parámetro el numero random
+
+En el componente del counter agregamos un nuevo boton que lanze un metodo del componente
+
+Archivo: src/components/counter-vuex.vue
+
+```vue
+<template>
+...
+ <button @click="incrementRandomInt">Random</button>
+...
+<template/>
+
+<script>
+ export default {
+   ...
+    methods: {
+            increment() {
+                this.$store.commit('increment')
+            },
+            incrementBy( ) {
+                this.$store.commit('incrementBy', 5)
+            },
+            incrementRandomInt() {
+                this.$store.dispatch('incrementRandomInt')
+           },
+        }
+}
+<script/>
+```
+
+El metodo incrementRandomInt lanza un dispatch a la accion `incrementRandomInt`
+
+
+

@@ -29,6 +29,10 @@ createApp(App)
     .mount('#app')
 ```
 
+### mapState
+
 [Leer el State - mapState](https://github.com/Tylung/vue-apuntes/wiki/Leer-el-State)
+
+### Mutations
 
 [Mutations](https://github.com/Tylung/vue-apuntes/wiki/Mutations)

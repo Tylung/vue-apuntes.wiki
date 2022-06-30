@@ -18,7 +18,7 @@
 
 [Redirections](https://github.com/Tylung/vue-apuntes/wiki/Redirections)
 
-# CustomLink
+### CustomLink
 
 [CustomLink Component](https://github.com/Tylung/vue-apuntes/wiki/CustomLink-Component)
 
@@ -30,6 +30,6 @@
 
 [DBZ Layout](https://github.com/Tylung/vue-apuntes/wiki/DBZ-Layout)
 
-# Guards
+### Guards
 
 [Guards](https://github.com/Tylung/vue-apuntes/wiki/Guards)
